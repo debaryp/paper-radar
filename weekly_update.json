@@ -1,18 +1,19 @@
 {
-  "generated": "2026-11-30T20:00:33.766224",
-  "date_from": "2026/06/03",
-  "date_to": "2026/11/30",
+  "generated": "2026-12-07T20:35:34.633042",
+  "date_from": "2026/06/10",
+  "date_to": "2026/12/07",
   "papers": [
     {
+      "pmid": "42678158",
+      "title": "xoxF-linked methanol oxidation signals recur across wetland metagenomes",
+      "authors": "Kaur S et al.",
+      "year": "2026",
+      "journal": "Microbiol Spectr",
+      "doi": "10.1128/spectrum.00889-26",
+      "source": "pubmed",
+      "abstract": "xoxF-linked methanol oxidation signals recur across wetland metagenomes.",
       "block": "A",
-      "block_label": "SolV & Lanthanide",
-      "title": "Keine neuen verifizierten Treffer",
-      "authors": "",
-      "year": "",
-      "journal": "",
-      "doi": "",
-      "source": "",
-      "no_result": true
+      "block_label": "SolV & Lanthanide"
     },
     {
       "block": "B",
@@ -26,44 +27,44 @@
       "no_result": true
     },
     {
-      "pmid": "43082236",
-      "title": "Single-cell transcriptomic profiling reveals sex-specific microglial responses to simulated galactic cosmic radiation without broad inflammatory activation",
-      "authors": "Osabutey MA et al.",
+      "pmid": "43111614",
+      "title": "Targeted alpha-irradiation differentially engages tumor cell-intrinsic inflammatory programs and immunogenic responses across murine tumor models",
+      "authors": "Jacquet C et al.",
       "year": "2026",
-      "journal": "Sci Rep",
-      "doi": "10.1038/s41598-026-77661-9",
+      "journal": "Eur J Nucl Med Mol Imaging",
+      "doi": "10.1007/s00259-026-08311-5",
       "source": "pubmed",
-      "abstract": "Single-cell transcriptomic profiling reveals sex-specific microglial responses to simulated galactic cosmic radiation without broad inflammatory activation.",
+      "abstract": "Targeted alpha-irradiation differentially engages tumor cell-intrinsic inflammatory programs and immunogenic responses across murine tumor models.",
       "block": "C",
       "block_label": "Transkriptomische Strahlenantworten"
     },
     {
-      "pmid": "42208211",
-      "title": "Mitigating UV-B radiation effects on growth and grain yield of qingke via abscisic acid-induced pathways and transcript-driven metabolic reprogramming",
-      "authors": "Shoaib N et al.",
-      "year": "2026",
-      "journal": "Plant Physiol Biochem",
-      "doi": "10.1016/j.plaphy.2026.111433",
+      "pmid": "42863270",
+      "title": "UV/sulfite-driven reductive bio-inactivation through collapse of cellular integrity and molecular functionality",
+      "authors": "Zhang Y et al.",
+      "year": "2027",
+      "journal": "Water Res",
+      "doi": "10.1016/j.watres.2026.127119",
       "source": "pubmed",
-      "abstract": "Mitigating UV-B radiation effects on growth and grain yield of qingke via abscisic acid-induced pathways and transcript-driven metabolic reprogramming.",
+      "abstract": "UV/sulfite-driven reductive bio-inactivation through collapse of cellular integrity and molecular functionality.",
       "block": "C",
       "block_label": "Transkriptomische Strahlenantworten"
     },
     {
-      "pmid": "43045753",
-      "title": "Oral Lactiplantibacillus plantarum accelerates nucleotide excision repair and suppresses UVB-induced checkpoint immunosuppression",
-      "authors": "Zheng Q et al.",
+      "pmid": "42854479",
+      "title": "Environmental aging alters the toxicity profiles of nanoplastics and generates biologically active soluble products",
+      "authors": "Wang XL et al.",
       "year": "2026",
-      "journal": "NPJ Biofilms Microbiomes",
-      "doi": "10.1038/s41522-026-01108-2",
+      "journal": "J Hazard Mater",
+      "doi": "10.1016/j.jhazmat.2026.143805",
       "source": "pubmed",
-      "abstract": "Oral Lactiplantibacillus plantarum accelerates nucleotide excision repair and suppresses UVB-induced checkpoint immunosuppression.",
+      "abstract": "Environmental aging alters the toxicity profiles of nanoplastics and generates biologically active soluble products.",
       "block": "C",
       "block_label": "Transkriptomische Strahlenantworten"
     }
   ],
-  "total_verified": 3,
+  "total_verified": 4,
   "zotero_loaded": false,
   "zotero_dois_filtered": 0,
-  "history_dois_filtered": 52
+  "history_dois_filtered": 50
 }
