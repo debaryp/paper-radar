@@ -1,5 +1,70 @@
 [
   {
+    "date": "2026-12-15T03:18:26.997277",
+    "papers": [
+      {
+        "pmid": "42720365",
+        "title": "QM/MM Reveals Coordination Shift behind Early Lanthanide Preference in Methanol Dehydrogenase XoxF",
+        "authors": "Alanís-Manzano EI et al.",
+        "year": "2026",
+        "journal": "J Phys Chem B",
+        "doi": "10.1021/acs.jpcb.6c03103",
+        "source": "pubmed",
+        "abstract": "QM/MM Reveals Coordination Shift behind Early Lanthanide Preference in Methanol Dehydrogenase XoxF.",
+        "block": "A",
+        "block_label": "SolV & Lanthanide"
+      },
+      {
+        "pmid": "42762932",
+        "title": "Potential-driven balance of extracellular electron transfer activity and microstructure stability in Shewanella biofilm for uranium recovery",
+        "authors": "Shu H et al.",
+        "year": "2027",
+        "journal": "Bioresour Technol",
+        "doi": "10.1016/j.biortech.2026.135867",
+        "source": "pubmed",
+        "abstract": "Potential-driven balance of extracellular electron transfer activity and microstructure stability in Shewanella biofilm for uranium recovery.",
+        "block": "B",
+        "block_label": "Actinide & Radionuklide"
+      },
+      {
+        "pmid": "42994231",
+        "title": "Far-UVC (222 nm) disrupts cell envelope integrity and protein architecture in late-lag-phase Microcystis aeruginosa: A proactive strategy for early-stage algal bloom control",
+        "authors": "Li L et al.",
+        "year": "2027",
+        "journal": "Water Res",
+        "doi": "10.1016/j.watres.2026.127252",
+        "source": "pubmed",
+        "abstract": "Far-UVC (222 nm) disrupts cell envelope integrity and protein architecture in late-lag-phase Microcystis aeruginosa: A proactive strategy for early-stage algal bloom control.",
+        "block": "C",
+        "block_label": "Transkriptomische Strahlenantworten"
+      },
+      {
+        "pmid": "42631491",
+        "title": "Molecular Omics Unveils the Antimicrobial Mechanism of UV-LED-Induced Chitosan Composite Film Against Penicillium italicum",
+        "authors": "Xing Y et al.",
+        "year": "2026",
+        "journal": "J Food Sci",
+        "doi": "10.1111/1750-3841.71385",
+        "source": "pubmed",
+        "abstract": "Molecular Omics Unveils the Antimicrobial Mechanism of UV-LED-Induced Chitosan Composite Film Against Penicillium italicum.",
+        "block": "C",
+        "block_label": "Transkriptomische Strahlenantworten"
+      },
+      {
+        "pmid": "42387605",
+        "title": "Integrative Identification of Anti-Photoaging Peptides From Stress-Tolerant Microorganisms via Machine Learning and KEAP1-NRF2 Docking",
+        "authors": "Lee H et al.",
+        "year": "2026",
+        "journal": "J Pept Sci",
+        "doi": "10.1002/psc.70115",
+        "source": "pubmed",
+        "abstract": "Integrative Identification of Anti-Photoaging Peptides From Stress-Tolerant Microorganisms via Machine Learning and KEAP1-NRF2 Docking.",
+        "block": "C",
+        "block_label": "Transkriptomische Strahlenantworten"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07T20:35:34.633244",
     "papers": [
       {
@@ -565,83 +630,6 @@
         "doi": "10.1080/15592324.2026.2686334",
         "source": "pubmed",
         "abstract": "Monochromatic light reprograms transcription, metabolism, and rhizosphere microbial communities in Salvia miltiorrhiza.",
-        "block": "C",
-        "block_label": "Transkriptomische Strahlenantworten"
-      }
-    ]
-  },
-  {
-    "date": "2026-09-21T13:43:52.811618",
-    "papers": [
-      {
-        "pmid": "42762933",
-        "title": "Microbial protein and lipid production from biogas and syngas using extremophilic methanotroph Methylacidiphilum fumariolicum Pic",
-        "authors": "Avila-Nuñez G et al.",
-        "year": "2026",
-        "journal": "Bioresour Technol",
-        "doi": "10.1016/j.biortech.2026.135895",
-        "source": "pubmed",
-        "abstract": "Microbial protein and lipid production from biogas and syngas using extremophilic methanotroph Methylacidiphilum fumariolicum Pic.",
-        "block": "A",
-        "block_label": "SolV & Lanthanide"
-      },
-      {
-        "pmid": "42750280",
-        "title": "Source-Independent Enrichment of Light Lanthanides: Microbial Mobilization, Selective Uptake, and Intracellular Storage",
-        "authors": "Gorniak L et al.",
-        "year": "2026",
-        "journal": "Environ Microbiol",
-        "doi": "10.1111/1462-2920.70413",
-        "source": "pubmed",
-        "abstract": "Source-Independent Enrichment of Light Lanthanides: Microbial Mobilization, Selective Uptake, and Intracellular Storage.",
-        "block": "A",
-        "block_label": "SolV & Lanthanide"
-      },
-      {
-        "pmid": "42742452",
-        "title": "Gut Microbiota Dysbiosis Mediates (125)I-Induced Radiation Colitis via Host Transcriptional Regulation",
-        "authors": "Liu P et al.",
-        "year": "2026",
-        "journal": "Immun Inflamm Dis",
-        "doi": "10.1002/iid3.70523",
-        "source": "pubmed",
-        "abstract": "Gut Microbiota Dysbiosis Mediates (125)I-Induced Radiation Colitis via Host Transcriptional Regulation.",
-        "block": "B",
-        "block_label": "Actinide & Radionuklide"
-      },
-      {
-        "pmid": "42737699",
-        "title": "Physiological and Transcriptomic Analysis of Shading Stress Responses in Calamus viminalis Seedlings",
-        "authors": "Chen B et al.",
-        "year": "2026",
-        "journal": "Int J Mol Sci",
-        "doi": "10.3390/ijms27177804",
-        "source": "pubmed",
-        "abstract": "Physiological and Transcriptomic Analysis of Shading Stress Responses in Calamus viminalis Seedlings.",
-        "block": "C",
-        "block_label": "Transkriptomische Strahlenantworten"
-      },
-      {
-        "pmid": "42291138",
-        "title": "Combined radiation and Listeria immunotherapy induces cytotoxic immunity that correlates with improved outcome in dogs with osteosarcoma",
-        "authors": "Mason NJ et al.",
-        "year": "2026",
-        "journal": "Mol Ther Oncol",
-        "doi": "10.1016/j.omton.2026.201243",
-        "source": "pubmed",
-        "abstract": "Combined radiation and Listeria immunotherapy induces cytotoxic immunity that correlates with improved outcome in dogs with osteosarcoma.",
-        "block": "C",
-        "block_label": "Transkriptomische Strahlenantworten"
-      },
-      {
-        "pmid": "42667161",
-        "title": "A Huaxian Formula Nanoformulation Confers Protection Against Acute Radiation-Induced Lung Injury by Targeting Ferroptosis",
-        "authors": "Quan L et al.",
-        "year": "2026",
-        "journal": "Adv Sci (Weinh)",
-        "doi": "10.1002/advs.77472",
-        "source": "pubmed",
-        "abstract": "A Huaxian Formula Nanoformulation Confers Protection Against Acute Radiation-Induced Lung Injury by Targeting Ferroptosis.",
         "block": "C",
         "block_label": "Transkriptomische Strahlenantworten"
       }
