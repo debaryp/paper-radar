@@ -1,5 +1,94 @@
 [
   {
+    "date": "2026-12-21T16:42:44.317392",
+    "papers": [
+      {
+        "pmid": "42762933",
+        "title": "Microbial protein and lipid production from biogas and syngas using extremophilic methanotroph Methylacidiphilum fumariolicum Pic",
+        "authors": "Avila-Nuñez G et al.",
+        "year": "2027",
+        "journal": "Bioresour Technol",
+        "doi": "10.1016/j.biortech.2026.135895",
+        "source": "pubmed",
+        "abstract": "Microbial protein and lipid production from biogas and syngas using extremophilic methanotroph Methylacidiphilum fumariolicum Pic.",
+        "block": "A",
+        "block_label": "SolV & Lanthanide"
+      },
+      {
+        "pmid": "42750280",
+        "title": "Source-Independent Enrichment of Light Lanthanides: Microbial Mobilization, Selective Uptake, and Intracellular Storage",
+        "authors": "Gorniak L et al.",
+        "year": "2026",
+        "journal": "Environ Microbiol",
+        "doi": "10.1111/1462-2920.70413",
+        "source": "pubmed",
+        "abstract": "Source-Independent Enrichment of Light Lanthanides: Microbial Mobilization, Selective Uptake, and Intracellular Storage.",
+        "block": "A",
+        "block_label": "SolV & Lanthanide"
+      },
+      {
+        "pmid": "43176031",
+        "title": "In Vitro Evaluation of the Biological Response to Clinically Relevant Alumina-Toughened Zirconia (ATZ) Surfaces",
+        "authors": "Scalia AC et al.",
+        "year": "2026",
+        "journal": "Int J Mol Sci",
+        "doi": "10.3390/ijms272310591",
+        "source": "pubmed",
+        "abstract": "In Vitro Evaluation of the Biological Response to Clinically Relevant Alumina-Toughened Zirconia (ATZ) Surfaces.",
+        "block": "A",
+        "block_label": "SolV & Lanthanide"
+      },
+      {
+        "pmid": "42742452",
+        "title": "Gut Microbiota Dysbiosis Mediates (125)I-Induced Radiation Colitis via Host Transcriptional Regulation",
+        "authors": "Liu P et al.",
+        "year": "2026",
+        "journal": "Immun Inflamm Dis",
+        "doi": "10.1002/iid3.70523",
+        "source": "pubmed",
+        "abstract": "Gut Microbiota Dysbiosis Mediates (125)I-Induced Radiation Colitis via Host Transcriptional Regulation.",
+        "block": "B",
+        "block_label": "Actinide & Radionuklide"
+      },
+      {
+        "pmid": "43206694",
+        "title": "Comparative transcriptomic analysis reveals wavelength-dependent responses of Lactiplantibacillus plantarum under LED light irradiation",
+        "authors": "Ahn SH et al.",
+        "year": "2026",
+        "journal": "BMC Microbiol",
+        "doi": "10.1186/s12866-026-05705-1",
+        "source": "pubmed",
+        "abstract": "Comparative transcriptomic analysis reveals wavelength-dependent responses of Lactiplantibacillus plantarum under LED light irradiation.",
+        "block": "C",
+        "block_label": "Transkriptomische Strahlenantworten"
+      },
+      {
+        "pmid": "43201370",
+        "title": "Radiation source-associated transcriptomic responses to gamma ray and electron beam irradiation in soybean roots",
+        "authors": "Lee JW et al.",
+        "year": "2026",
+        "journal": "Front Plant Sci",
+        "doi": "10.3389/fpls.2026.1940378",
+        "source": "pubmed",
+        "abstract": "Radiation source-associated transcriptomic responses to gamma ray and electron beam irradiation in soybean roots.",
+        "block": "C",
+        "block_label": "Transkriptomische Strahlenantworten"
+      },
+      {
+        "pmid": "42966542",
+        "title": "Optimizing UV-B induced prophage activation for restructuring microbial aggregates and suppressing recolonization in membrane filtration systems",
+        "authors": "Zhang S et al.",
+        "year": "2027",
+        "journal": "Bioresour Technol",
+        "doi": "10.1016/j.biortech.2026.136172",
+        "source": "pubmed",
+        "abstract": "Optimizing UV-B induced prophage activation for restructuring microbial aggregates and suppressing recolonization in membrane filtration systems.",
+        "block": "C",
+        "block_label": "Transkriptomische Strahlenantworten"
+      }
+    ]
+  },
+  {
     "date": "2026-12-15T03:18:26.997277",
     "papers": [
       {
@@ -577,59 +666,6 @@
         "doi": "10.1016/j.mrrev.2026.108610",
         "source": "pubmed",
         "abstract": "Molecular Mechanisms of Radiation-Induced Oxidative Stress: A Genomic Perspective.",
-        "block": "C",
-        "block_label": "Transkriptomische Strahlenantworten"
-      }
-    ]
-  },
-  {
-    "date": "2026-09-28T15:04:45.414686",
-    "papers": [
-      {
-        "pmid": "42353212",
-        "title": "Comparative Genomic Analysis and Data About the Metabolism of the Genus Sphaerotilus Provide the First Evidence of Methylotrophic Growth and Reveal Two Strategies of Methanol Oxidation and C1 Compound Assimilation",
-        "authors": "Smolyakov DD et al.",
-        "year": "2026",
-        "journal": "Int J Mol Sci",
-        "doi": "10.3390/ijms27125498",
-        "source": "pubmed",
-        "abstract": "Comparative Genomic Analysis and Data About the Metabolism of the Genus Sphaerotilus Provide the First Evidence of Methylotrophic Growth and Reveal Two Strategies of Methanol Oxidation and C1 Compound Assimilation.",
-        "block": "A",
-        "block_label": "SolV & Lanthanide"
-      },
-      {
-        "pmid": "41563231",
-        "title": "Pretreatment Chromosomal Instability Correlates With Radiation Sensitivity in Squamous Cell Cancers",
-        "authors": "Cosper PF et al.",
-        "year": "2026",
-        "journal": "Int J Radiat Oncol Biol Phys",
-        "doi": "10.1016/j.ijrobp.2025.12.014",
-        "source": "pubmed",
-        "abstract": "Pretreatment Chromosomal Instability Correlates With Radiation Sensitivity in Squamous Cell Cancers.",
-        "block": "C",
-        "block_label": "Transkriptomische Strahlenantworten"
-      },
-      {
-        "pmid": "42679049",
-        "title": "A skin-kidney neutrophil axis links ultraviolet exposure to renal angiogenesis and tissue remodeling in healthy and lupus kidneys",
-        "authors": "Cortez A et al.",
-        "year": "2026",
-        "journal": "J Immunol",
-        "doi": "10.1093/jimmun/vkag178",
-        "source": "pubmed",
-        "abstract": "A skin-kidney neutrophil axis links ultraviolet exposure to renal angiogenesis and tissue remodeling in healthy and lupus kidneys.",
-        "block": "C",
-        "block_label": "Transkriptomische Strahlenantworten"
-      },
-      {
-        "pmid": "42298774",
-        "title": "Monochromatic light reprograms transcription, metabolism, and rhizosphere microbial communities in Salvia miltiorrhiza",
-        "authors": "Chen X et al.",
-        "year": "2026",
-        "journal": "Plant Signal Behav",
-        "doi": "10.1080/15592324.2026.2686334",
-        "source": "pubmed",
-        "abstract": "Monochromatic light reprograms transcription, metabolism, and rhizosphere microbial communities in Salvia miltiorrhiza.",
         "block": "C",
         "block_label": "Transkriptomische Strahlenantworten"
       }
